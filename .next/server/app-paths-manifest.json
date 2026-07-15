@@ -1,0 +1,8 @@
+{
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/join-us/page": "app/[locale]/join-us/page.js",
+  "/[locale]/news/page": "app/[locale]/news/page.js",
+  "/[locale]/gallery/page": "app/[locale]/gallery/page.js",
+  "/[locale]/about/page": "app/[locale]/about/page.js",
+  "/[locale]/projects/page": "app/[locale]/projects/page.js"
+}
